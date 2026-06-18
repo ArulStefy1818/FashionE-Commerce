@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-Commerce</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <a href="index.html" class="logo">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+        <form class="search-box" id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+            <i class="fas fa-search"></i>
+        </form>
+
+        <div class="header-icons">
+            <a href="login.html">
+                <i class="far fa-user"></i>
+                <span>Login</span>
+            </a>
+
+            <a href="cart.html" class="cart-link">
+    <i class="fas fa-shopping-bag"></i>
+    <span>Bag</span>
+    <span id="cart-count">0</span>
+</a>
+        </div>
+
+    </div>
+
+
+<nav class="navbar">
+
+    <div class="close-btn">
+        <i class="fas fa-times"></i>
+    </div>
+
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="#">Men <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="shirt.html">Shirts</a>
+                <a href="jean.html">Jeans</a>
+                <a href="men-footwear.html">Footwear</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Women <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="dress.html">Dresses</a>
+                <a href="women-footwear.html">Footwear</a>
+                <a href="handbags.html">Handbags</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Kids <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="boy.html">Boys Wear</a>
+                <a href="girl.html">Girls Wear</a>
+            </div>
+        </div>
+
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- WOMEN'S DRESS BANNER -->
+
+<section class="page-banner womens-banner">
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-content">
+
+        <span class="banner-tag">
+            Elegant Women's Collection
+        </span>
+
+        <h1>Women's Fashion Dresses</h1>
+
+        <p>
+            Discover trendy dresses, party wear, casual outfits,
+            and elegant styles designed for modern women.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+WOMEN'S DRESSES SECTION
+========================= -->
+
+<section class="womens-dresses" data-aos="fade-right">
+
+    <div class="shirts-grid">
+
+        <!-- Product 1 -->
+
+        <div class="shirt-card"
+             data-name="Floral Summer Dress"
+             data-price="1499"
+             data-image="dress1.webp" data-aos="zoom-in">
+
+            <span class="sale-badge">25% OFF</span>
+
+            <img src="dress1.webp" alt="Floral Dress">
+
+            <div class="shirt-info">
+                <h3>Floral Summer Dress</h3>
+                <p>Lightweight and perfect for casual outings.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1499</span>
+                    <span class="old-price">₹1999</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 2 -->
+
+        <div class="shirt-card"
+             data-name="Elegant Party Gown"
+             data-price="2499"
+             data-image="dress2.webp" data-aos="zoom-in">
+
+            <span class="sale-badge">30% OFF</span>
+
+            <img src="dress2.webp" alt="Party Gown">
+
+            <div class="shirt-info">
+                <h3>Elegant Party Gown</h3>
+                <p>Perfect choice for parties and celebrations.</p>
+
+                <div class="price">
+                    <span class="new-price">₹2499</span>
+                    <span class="old-price">₹3499</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 3 -->
+
+        <div class="shirt-card"
+             data-name="Designer Maxi Dress"
+             data-price="1899"
+             data-image="dress3.webp" data-aos="zoom-in">
+
+            <span class="sale-badge">20% OFF</span>
+
+            <img src="dress3.webp" alt="Maxi Dress">
+
+            <div class="shirt-info">
+                <h3>Designer Maxi Dress</h3>
+                <p>Modern elegance with a comfortable fit.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1899</span>
+                    <span class="old-price">₹2399</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 4 -->
+
+        <div class="shirt-card"
+             data-name="Casual Midi Dress"
+             data-price="1299"
+             data-image="dress4.webp" data-aos="zoom-in">
+
+            <span class="sale-badge">15% OFF</span>
+
+            <img src="dress4.webp" alt="Midi Dress">
+
+            <div class="shirt-info">
+                <h3>Casual Midi Dress</h3>
+                <p>Stylish everyday wear with premium comfort.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1299</span>
+                    <span class="old-price">₹1599</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 5 -->
+<div class="shirt-card"
+     data-name="Boho Maxi Dress"
+     data-price="1799"
+     data-image="dress5.webp"
+     data-aos="zoom-in">
+
+    <span class="sale-badge">20% OFF</span>
+
+    <img src="dress5.webp" alt="Boho Maxi Dress">
+
+    <div class="shirt-info">
+        <h3>Boho Maxi Dress</h3>
+        <p>Trendy bohemian style perfect for outings.</p>
+
+        <div class="price">
+            <span class="new-price">₹1799</span>
+            <span class="old-price">₹2249</span>
+        </div>
+
+        <a href="#" class="shop-btn">Add to Cart</a>
+    </div>
+</div>
+
+<!-- Product 6 -->
+<div class="shirt-card"
+     data-name="Evening Silk Gown"
+     data-price="2999"
+     data-image="dress6.webp"
+     data-aos="zoom-in">
+
+    <span class="sale-badge">30% OFF</span>
+
+    <img src="dress6.webp" alt="Silk Gown">
+
+    <div class="shirt-info">
+        <h3>Evening Silk Gown</h3>
+        <p>Luxury design for parties and events.</p>
+
+        <div class="price">
+            <span class="new-price">₹2999</span>
+            <span class="old-price">₹4299</span>
+        </div>
+
+        <a href="#" class="shop-btn">Add to Cart</a>
+    </div>
+</div>
+
+<!-- Product 7 -->
+<div class="shirt-card"
+     data-name="Casual Summer Short Dress"
+     data-price="999"
+     data-image="dress7.webp"
+     data-aos="zoom-in">
+
+    <span class="sale-badge">25% OFF</span>
+
+    <img src="dress7.webp" alt="Short Dress">
+
+    <div class="shirt-info">
+        <h3>Casual Summer Short Dress</h3>
+        <p>Light, fresh and perfect for hot days.</p>
+
+        <div class="price">
+            <span class="new-price">₹999</span>
+            <span class="old-price">₹1299</span>
+        </div>
+
+        <a href="#" class="shop-btn">Add to Cart</a>
+    </div>
+</div>
+
+<!-- Product 8 -->
+<div class="shirt-card"
+     data-name="Elegant Satin Dress"
+     data-price="2199"
+     data-image="dress8.webp"
+     data-aos="zoom-in">
+
+    <span class="sale-badge">15% OFF</span>
+
+    <img src="dress8.webp" alt="Satin Dress">
+
+    <div class="shirt-info">
+        <h3>Elegant Satin Dress</h3>
+        <p>Smooth satin finish for classy look.</p>
+
+        <div class="price">
+            <span class="new-price">₹2199</span>
+            <span class="old-price">₹2599</span>
+        </div>
+
+        <a href="#" class="shop-btn">Add to Cart</a>
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+PROFESSIONAL FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <!-- NEWSLETTER -->
+
+    <div class="footer-newsletter">
+
+        <h3>Subscribe Newsletter</h3>
+
+        <p>
+            Get updates on new arrivals, exclusive offers,
+            and seasonal discounts.
+        </p>
+
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </div>
+
+
+    <div class="footer-container">
+
+        <!-- LOGO & ABOUT -->
+
+        <div class="footer-column footer-about">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, footwear, accessories, and lifestyle products.
+                We deliver premium quality products at affordable prices
+                with secure shopping and fast delivery.
+            </p>
+
+            <div class="footer-social">
+                <a href="404.html" >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CATEGORIES -->
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="shirt.html">Men's Fashion</a></li>
+                <li><a href="dress.html">Women's Fashion</a></li>
+                <li><a href="boy.html">Boys Wear</a></li>
+                <li><a href="girl.html">Girls Wear</a></li>
+                <li><a href="men-footwear.html">Men's Footwear</a></li>
+                <li><a href="women-footwear.html">Women's Footwear</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-column">
+
+            <h3>Contact Info</h3>
+
+            <ul class="footer-contact">
+
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Chennai, Tamil Nadu, India
+                </li>
+
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    +91 98765 43210
+                </li>
+
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    stackly@shopmart.com
+                </li>
+
+                <li>
+                    <i class="fas fa-clock"></i>
+                    Mon - Sat : 9:00 AM - 8:00 PM
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly ShopMart. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms & Conditions</a>
+            <a href="404.html">Refund Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

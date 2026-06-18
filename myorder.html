@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="customer-dashboard.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customer-dashboard.html">
+                <i class="fas fa-home"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="myorder.html">
+                <i class="fas fa-shopping-bag"></i>
+                My Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">
+                <i class="fas fa-heart"></i>
+                Wishlist
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="address.html">
+                <i class="fas fa-map-marker-alt"></i>
+                Addresses
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Customer Dashboard</h2>
+
+        <div class="customer-profile">
+    <i class="fas fa-user-circle"></i>
+    <span id="customerEmail"></span>
+</div>
+
+    </div>
+
+    <!-- =========================
+MY ORDERS SECTION
+========================= -->
+
+<div class="orders-section">
+
+    <div class="section-header">
+
+        <h3>My Orders</h3>
+
+        <a href="404.html" class="view-all-btn">
+            View All Orders
+        </a>
+
+    </div>
+
+    <div class="orders-grid">
+
+        <!-- ORDER 1 -->
+
+        <div class="order-card">
+
+            <img src="shirt1.webp" alt="Product">
+
+            <div class="order-details">
+
+                <h4>Premium Men's Shirt</h4>
+
+                <p>Order ID: #ORD1001</p>
+
+                <p>Price: ₹999</p>
+
+                <p>Date: 18 Jun 2026</p>
+
+                <span class="order-status delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+            <div class="order-actions">
+
+                <button class="track-btn">
+                    <i class="fas fa-truck"></i>
+                    Track
+                </button>
+
+                <button class="invoice-btn">
+                    <i class="fas fa-file-invoice"></i>
+                    Invoice
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ORDER 2 -->
+
+        <div class="order-card">
+
+            <img src="shoe1.webp" alt="Product">
+
+            <div class="order-details">
+
+                <h4>Running Sneakers</h4>
+
+                <p>Order ID: #ORD1002</p>
+
+                <p>Price: ₹1,899</p>
+
+                <p>Date: 17 Jun 2026</p>
+
+                <span class="order-status processing">
+                    Processing
+                </span>
+
+            </div>
+
+            <div class="order-actions">
+
+                <button class="track-btn">
+                    <i class="fas fa-truck"></i>
+                    Track
+                </button>
+
+                <button class="invoice-btn">
+                    <i class="fas fa-file-invoice"></i>
+                    Invoice
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ORDER 3 -->
+
+        <div class="order-card">
+
+            <img src="watch.webp" alt="Product">
+
+            <div class="order-details">
+
+                <h4>Luxury Watch</h4>
+
+                <p>Order ID: #ORD1003</p>
+
+                <p>Price: ₹3,499</p>
+
+                <p>Date: 16 Jun 2026</p>
+
+                <span class="order-status shipped">
+                    Shipped
+                </span>
+
+            </div>
+
+            <div class="order-actions">
+
+                <button class="track-btn">
+                    <i class="fas fa-truck"></i>
+                    Track
+                </button>
+
+                <button class="invoice-btn">
+                    <i class="fas fa-file-invoice"></i>
+                    Invoice
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ORDER 4 -->
+
+        <div class="order-card">
+
+            <img src="dress2.webp" alt="Product">
+
+            <div class="order-details">
+
+                <h4>Women's Party Dress</h4>
+
+                <p>Order ID: #ORD1004</p>
+
+                <p>Price: ₹2,299</p>
+
+                <p>Date: 15 Jun 2026</p>
+
+                <span class="order-status delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+            <div class="order-actions">
+
+                <button class="track-btn">
+                    <i class="fas fa-truck"></i>
+                    Track
+                </button>
+
+                <button class="invoice-btn">
+                    <i class="fas fa-file-invoice"></i>
+                    Invoice
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+</html>

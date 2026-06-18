@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+    </div>
+
+    <ul>
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-chart-line"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="order.html">
+                <i class="fas fa-shopping-cart"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="reviews.html">
+                <i class="fas fa-star"></i>
+                Reviews
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fas fa-cog"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="adminEmail"></span>
+        </div>
+
+    </div>
+
+    <!-- =========================
+CATEGORIES SECTION
+========================= -->
+
+<div class="categories-section">
+
+    <div class="section-header">
+
+        <h3>Category Management</h3>
+
+        <a href="404.html" class="add-category-btn">
+            <i class="fas fa-plus"></i>
+            Add Category
+        </a>
+
+    </div>
+
+    <div class="categories-grid">
+
+        <!-- CATEGORY 1 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-tshirt"></i>
+            </div>
+
+            <h4>Men's Fashion</h4>
+
+            <p>
+                Shirts, T-Shirts, Jeans, Jackets,
+                Footwear and Accessories.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 120</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CATEGORY 2 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-female"></i>
+            </div>
+
+            <h4>Women's Fashion</h4>
+
+            <p>
+                Dresses, Tops, Handbags,
+                Footwear and Accessories.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 95</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CATEGORY 3 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-shoe-prints"></i>
+            </div>
+
+            <h4>Men's Footwear</h4>
+
+            <p>
+                Running Shoes, Sneakers,
+                Formal Shoes.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 70</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CATEGORY 4 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-child-dress"></i>
+            </div>
+
+            <h4>Girl Kids Wear</h4>
+
+            <p>
+                Dress, Footwear, Fashion Items.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 45</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CATEGORY 5 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-shirt"></i>
+            </div>
+
+            <h4>Boy's Kids Wear</h4>
+
+            <p>
+                 Dress, Footwear.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 60</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CATEGORY 6 -->
+
+        <div class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-shoe-prints"></i>
+            </div>
+
+            <h4>Women's Footwear</h4>
+
+            <p>
+                Running Shoes, Hign Heels,
+                Sandals and Sneakers.
+            </p>
+
+            <div class="category-stats">
+                <span>Products: 30</span>
+            </div>
+
+            <div class="category-actions">
+
+                <button class="view-btn">
+                    <i class="fas fa-eye"></i>
+                    View
+                </button>
+
+                <button class="edit-btn">
+                    <i class="fas fa-edit"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

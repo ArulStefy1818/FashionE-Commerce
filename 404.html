@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>404 - Page Not Found</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#000,#111,#1a1a1a);
+    overflow:hidden;
+}
+
+/* Background Glow */
+
+body::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#ff3f6c;
+    border-radius:50%;
+    filter:blur(180px);
+    opacity:.25;
+    top:-150px;
+    right:-150px;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background: #ff3f6c;
+    border-radius:50%;
+    filter:blur(180px);
+    opacity:.25;
+    bottom:-120px;
+    left:-120px;
+}
+
+.error-container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    padding:40px;
+    max-width:700px;
+}
+
+/* 404 */
+
+.error-code{
+    font-size:180px;
+    font-weight:800;
+    line-height:1;
+    color:#fff;
+    text-shadow:0 0 30px rgba(255,63,108,.5);
+    animation:float 3s ease-in-out infinite;
+}
+
+.error-title{
+    color:#fff;
+    font-size:40px;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+.error-text{
+    color:#ccc;
+    font-size:17px;
+    line-height:1.8;
+    max-width:550px;
+    margin:auto;
+}
+
+/* Buttons */
+
+.error-buttons{
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    padding:14px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* Home Button */
+
+.home-btn{
+    background:#ff3f6c;
+    color:#fff;
+}
+
+.home-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(255,63,108,.4);
+}
+
+/* Back Button */
+
+.back-btn{
+    border:2px solid #fff;
+    color:#fff;
+}
+
+.back-btn:hover{
+    background:#fff;
+    color:#111;
+    transform:translateY(-5px);
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .error-code{
+        font-size:120px;
+    }
+
+    .error-title{
+        font-size:28px;
+    }
+
+    .error-text{
+        font-size:15px;
+    }
+
+    .btn{
+        width:220px;
+        justify-content:center;
+    }
+}
+
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="error-container">
+
+    <h1 class="error-code">404</h1>
+
+    <h2 class="error-title">Oops! Page Not Found</h2>
+
+    <p class="error-text">
+        The page you're looking for might have been removed,
+        renamed, or is temporarily unavailable.
+    </p>
+
+    <div class="error-buttons">
+
+    <a href="index.html" class="btn home-btn">
+        <i class="fas fa-home"></i>
+        Go Home
+    </a>
+
+    <a href="#" class="btn back-btn" id="goBackBtn">
+        <i class="fas fa-arrow-left"></i>
+        Go Back
+    </a>
+
+</div>
+
+</div>
+
+<script>
+const goBackBtn = document.getElementById("goBackBtn");
+
+goBackBtn.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    // Check if user came from another page
+    if (document.referrer && document.referrer !== window.location.href) {
+        window.history.back();
+    } else {
+        // Fallback to Home Page
+        window.location.href = "index.html";
+    }
+});
+</script>
+
+</body>
+</html>

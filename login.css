@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#000;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+}
+
+/* =========================
+WRAPPER
+========================= */
+
+.wrapper{
+    width:950px;
+    max-width:95%;
+    display:flex;
+    background:#111;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.6);
+    animation:fadeUp 0.8s ease;
+}
+
+/* =========================
+LEFT PANEL
+========================= */
+
+.left{
+    width:40%;
+    background:linear-gradient(135deg,#fff,#ff3f6c);
+    color:#000;
+    padding:35px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+/* =========================
+LOGO CONTAINER
+========================= */
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+/* =========================
+LOGO IMAGE BASE STYLE
+========================= */
+
+.logo img{
+    height:60px;
+    width:auto;
+    cursor:pointer;
+    transition:all 0.4s ease;
+
+    /* 🎨 Default Theme Color (Pink Tint Effect) */
+    filter: brightness(0)
+            saturate(100%)
+            invert(42%)
+            sepia(90%)
+            saturate(3000%)
+            hue-rotate(315deg)
+            brightness(105%)
+            contrast(105%);
+}
+
+/* =========================
+HOVER EFFECT (GLOW + BLUE SHIFT)
+========================= */
+
+.logo img:hover{
+    transform:scale(1.08) rotate(-2deg);
+
+    /* 💙 Hover Color (Blue Theme) + Glow */
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(42%)
+    sepia(90%)
+    saturate(3000%)
+    hue-rotate(315deg)
+    brightness(105%)
+    contrast(105%)
+    drop-shadow(0 0 12px rgba(255,63,108,0.6));
+}
+/* =========================
+ACTIVE CLICK EFFECT
+========================= */
+
+.logo img:active{
+    transform:scale(0.95);
+}
+
+/* =========================
+OPTIONAL FLOAT ANIMATION
+========================= */
+
+@keyframes logoFloat{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-5px);
+    }
+}
+
+.logo img{
+    animation:logoFloat 4s ease-in-out infinite;
+}
+
+.desc{
+    margin-top:20px;
+    font-size:14px;
+    line-height:1.7;
+    opacity:0.9;
+}
+
+/* HOME BUTTON */
+
+.home-btn{
+    display:inline-block;
+    text-align:center;
+    padding:12px 15px;
+    background:#fff;
+    color:#ff3f6c;
+    text-decoration:none;
+    font-weight:700;
+    border-radius:30px;
+    transition:0.3s ease;
+}
+
+.home-btn:hover{
+    background:#000;
+    color:#fff;
+    transform:translateY(-4px);
+}
+
+/* =========================
+RIGHT PANEL
+========================= */
+
+.right{
+    width:60%;
+    padding:35px;
+    background:#111;
+}
+
+/* TABS */
+
+.tabs{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.tabs button{
+    flex:1;
+    padding:12px;
+    border:none;
+    cursor:pointer;
+    background:#1a1a1a;
+    color:#ccc;
+    font-weight:600;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.tabs button.active{
+    background:#ff3f6c;
+    color:#fff;
+    box-shadow:0 10px 25px rgba(255,63,108,0.3);
+}
+
+/* =========================
+FORMS
+========================= */
+
+.form{
+    display:none;
+    animation:fadeUp 0.5s ease;
+}
+
+.form.active{
+    display:block;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:15px;
+}
+
+input, select{
+    width:100%;
+    padding:13px 15px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.1);
+    background:#0a0a0a;
+    color:#fff;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus, select:focus{
+    border-color:#ff3f6c;
+    box-shadow:0 0 15px rgba(255,63,108,0.2);
+}
+
+/* EYE ICON */
+
+.eye{
+    position:absolute;
+    right:12px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#aaa;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.eye:hover{
+    color:#ff3f6c;
+}
+
+/* OPTIONS */
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:14px;
+    margin-bottom:15px;
+    color:#ccc;
+}
+
+/* LEFT SIDE (Checkbox + text aligned properly) */
+.options label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    cursor:pointer;
+    user-select:none;
+}
+
+/* Checkbox styling */
+.options input[type="checkbox"]{
+    width:16px;
+    height:16px;
+    accent-color:#ff3f6c; /* pink theme color */
+    cursor:pointer;
+}
+
+/* Forgot password link */
+.options a{
+    color:#ff3f6c;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.options a:hover{
+    text-decoration:underline;
+    color:#fff;
+}
+/* BUTTON */
+
+.submit{
+    width:100%;
+    padding:13px;
+    border:none;
+    background:#ff3f6c;
+    color:#fff;
+    font-weight:700;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(255,63,108,0.2);
+}
+
+.submit:hover{
+    background:#fff;
+    color:#ff3f6c;
+    transform:translateY(-3px);
+}
+
+/* SWITCH TEXT */
+
+.switch{
+    margin-top:15px;
+    text-align:center;
+    color:#ccc;
+    font-size:14px;
+}
+
+.switch span{
+    color:#ff3f6c;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.switch span:hover{
+    text-decoration:underline;
+}
+
+/* =========================
+ANIMATION
+========================= */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .wrapper{
+        flex-direction:column;
+    }
+
+    .left{
+        width:100%;
+        padding:25px;
+        text-align:center;
+    }
+
+    .right{
+        width:100%;
+        padding:25px;
+    }
+
+    .logo a{
+        justify-content:center;
+        font-size:20px;
+    }
+
+    .tabs button{
+        font-size:14px;
+        padding:10px;
+    }
+
+    .submit{
+        font-size:15px;
+    }
+}
+
+@media(max-width:480px){
+
+    .wrapper{
+        border-radius:12px;
+    }
+
+    .left{
+        padding:20px;
+    }
+
+    .right{
+        padding:20px;
+    }
+
+    input, select{
+        padding:12px;
+        font-size:14px;
+    }
+
+    .submit{
+        padding:12px;
+        font-size:14px;
+    }
+
+    .options{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+}

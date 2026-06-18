@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="customer-dashboard.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customer-dashboard.html">
+                <i class="fas fa-home"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="myorder.html">
+                <i class="fas fa-shopping-bag"></i>
+                My Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">
+                <i class="fas fa-heart"></i>
+                Wishlist
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="address.html">
+                <i class="fas fa-map-marker-alt"></i>
+                Addresses
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Customer Dashboard</h2>
+
+        <div class="customer-profile">
+    <i class="fas fa-user-circle"></i>
+    <span id="customerEmail"></span>
+</div>
+
+    </div>
+
+    <!-- =========================
+WISHLIST SECTION
+========================= -->
+
+<div class="wishlist-section">
+
+    <div class="section-header">
+
+        <h3>My Wishlist</h3>
+
+        <a href="404.html" class="view-all-btn">
+            View All Wishlist
+        </a>
+
+    </div>
+
+    <div class="wishlist-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="shirt1.webp" alt="Men Shirt">
+
+                <span class="wishlist-badge">
+                    New
+                </span>
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h4>Premium Men's Shirt</h4>
+
+                <p class="product-category">
+                    Men's Fashion
+                </p>
+
+                <h5>₹999</h5>
+
+                <div class="wishlist-actions">
+
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="remove-btn">
+                        <i class="fas fa-trash"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="shoe1.webp" alt="Shoes">
+
+                <span class="wishlist-badge">
+                    Sale
+                </span>
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h4>Running Sneakers</h4>
+
+                <p class="product-category">
+                    Footwear
+                </p>
+
+                <h5>₹1,899</h5>
+
+                <div class="wishlist-actions">
+
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="remove-btn">
+                        <i class="fas fa-trash"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="watch.webp" alt="Watch">
+
+                <span class="wishlist-badge">
+                    Hot
+                </span>
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h4>Luxury Watch</h4>
+
+                <p class="product-category">
+                    Accessories
+                </p>
+
+                <h5>₹3,499</h5>
+
+                <div class="wishlist-actions">
+
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="remove-btn">
+                        <i class="fas fa-trash"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="dress2.webp" alt="Dress">
+
+                <span class="wishlist-badge">
+                    Trend
+                </span>
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h4>Women's Party Dress</h4>
+
+                <p class="product-category">
+                    Women's Fashion
+                </p>
+
+                <h5>₹2,299</h5>
+
+                <div class="wishlist-actions">
+
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="remove-btn">
+                        <i class="fas fa-trash"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 5 -->
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="handbag1.webp" alt="Handbag">
+
+                <span class="wishlist-badge">
+                    Popular
+                </span>
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h4>Leather Handbag</h4>
+
+                <p class="product-category">
+                    Accessories
+                </p>
+
+                <h5>₹1,499</h5>
+
+                <div class="wishlist-actions">
+
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="remove-btn">
+                        <i class="fas fa-trash"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+         
+
+    </div>
+
+</div>
+
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+</html>

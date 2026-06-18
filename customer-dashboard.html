@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="customer-dashboard.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customer-dashboard.html">
+                <i class="fas fa-home"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="myorder.html">
+                <i class="fas fa-shopping-bag"></i>
+                My Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">
+                <i class="fas fa-heart"></i>
+                Wishlist
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="address.html">
+                <i class="fas fa-map-marker-alt"></i>
+                Addresses
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Customer Dashboard</h2>
+
+        <div class="customer-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="customerEmail"></span>
+        </div>
+
+    </div>
+
+    <!-- DASHBOARD CARDS -->
+
+    <div class="dashboard-cards">
+
+        <div class="card">
+
+            <i class="fas fa-shopping-bag"></i>
+
+            <h3>24</h3>
+
+            <p>Total Orders</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-heart"></i>
+
+            <h3>12</h3>
+
+            <p>Wishlist Items</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-truck"></i>
+
+            <h3>3</h3>
+
+            <p>Orders In Transit</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-star"></i>
+
+            <h3>8</h3>
+
+            <p>Reviews Given</p>
+
+        </div>
+
+    </div>
+
+    <!-- RECENT ORDERS -->
+
+    <div class="dashboard-section">
+
+        <div class="section-header">
+
+            <h3>Recent Orders</h3>
+
+            <a href="404.html">View All</a>
+
+        </div>
+
+        <div class="order-list">
+
+            <div class="order-item">
+                <span>#ORD1001</span>
+                <span>Premium Shirt</span>
+                <span>₹999</span>
+                <span class="delivered">Delivered</span>
+            </div>
+
+            <div class="order-item">
+                <span>#ORD1002</span>
+                <span>Running Shoes</span>
+                <span>₹1,899</span>
+                <span class="processing">Processing</span>
+            </div>
+
+            <div class="order-item">
+                <span>#ORD1003</span>
+                <span>Luxury Watch</span>
+                <span>₹3,499</span>
+                <span class="shipped">Shipped</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- WISHLIST -->
+
+    <div class="dashboard-section">
+
+        <div class="section-header">
+
+            <h3>Wishlist Products</h3>
+
+            <a href="404.html">View All</a>
+
+        </div>
+
+        <div class="wishlist-grid">
+
+            <div class="wishlist-card">
+
+                <img src="shirt1.webp" alt="Product">
+
+                <h4>Men's Shirt</h4>
+
+                <p>₹999</p>
+
+            </div>
+
+            <div class="wishlist-card">
+
+                <img src="shoe1.webp" alt="Product">
+
+                <h4>Running Shoes</h4>
+
+                <p>₹1,899</p>
+
+            </div>
+
+            <div class="wishlist-card">
+
+                <img src="watch.webp" alt="Product">
+
+                <h4>Luxury Watch</h4>
+
+                <p>₹3,499</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-Commerce</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <a href="index.html" class="logo">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+        <form class="search-box" id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+            <i class="fas fa-search"></i>
+        </form>
+
+        <div class="header-icons">
+            <a href="login.html">
+                <i class="far fa-user"></i>
+                <span>Login</span>
+            </a>
+
+            <a href="cart.html" class="cart-link">
+    <i class="fas fa-shopping-bag"></i>
+    <span>Bag</span>
+    <span id="cart-count">0</span>
+</a>
+        </div>
+
+    </div>
+
+
+<nav class="navbar">
+
+    <div class="close-btn">
+        <i class="fas fa-times"></i>
+    </div>
+
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="#">Men <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="shirt.html">Shirts</a>
+                <a href="jean.html">Jeans</a>
+                <a href="men-footwear.html">Footwear</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Women <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="dress.html">Dresses</a>
+                <a href="women-footwear.html">Footwear</a>
+                <a href="handbags.html">Handbags</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Kids <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="boy.html">Boys Wear</a>
+                <a href="girl.html">Girls Wear</a>
+            </div>
+        </div>
+
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- =========================
+CONTACT HEADER SECTION
+========================= -->
+
+<section class="contact-header-section">
+
+    <div class="contact-header-content" data-aos="fade-up">
+
+        <span class="contact-subtitle">Get In Touch</span>
+
+        <h2>We’re Here to Help You</h2>
+
+        <p>
+            Have questions about your order, products, or support?  
+            Our team is ready to assist you 24/7 with quick responses.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+CONTACT DETAILS + FORM
+========================= -->
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info" data-aos="fade-right">
+
+            <h3>Contact Information</h3>
+
+            <div class="info-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Chennai, Tamil Nadu, India</p>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-phone"></i>
+                <p>+91 98765 43210</p>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-envelope"></i>
+                <p>stackly@shopmart.com</p>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-clock"></i>
+                <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form" data-aos="fade-left">
+
+            <h3>Send Message</h3>
+
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" placeholder="Subject">
+                <textarea name="message" placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+MAP SECTION
+========================= -->
+
+<section class="map-section" data-aos="zoom-in">
+
+    <h2>Find Us on Map</h2>
+
+    <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.1931540368433!2d80.2707!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267c3d0b5a6c3%3A0x8f7e3c1b8f3f4c0!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+</section>
+
+<section class="faq-section">
+
+    <h2 data-aos="fade-up">Frequently Asked Questions</h2>
+
+    <div class="faq-box">
+
+        <div class="faq-item" data-aos="fade-up">
+            <h3>How long does delivery take?</h3>
+            <p>Usually 3–7 business days depending on location.</p>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+            <h3>Do you offer returns?</h3>
+            <p>Yes, easy returns within 7 days of delivery.</p>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <h3>Is payment secure?</h3>
+            <p>Yes, 100% secure payment gateway is used.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+PROFESSIONAL FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <!-- NEWSLETTER -->
+
+    <div class="footer-newsletter">
+
+        <h3>Subscribe Newsletter</h3>
+
+        <p>
+            Get updates on new arrivals, exclusive offers,
+            and seasonal discounts.
+        </p>
+
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </div>
+
+
+    <div class="footer-container">
+
+        <!-- LOGO & ABOUT -->
+
+        <div class="footer-column footer-about">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, footwear, accessories, and lifestyle products.
+                We deliver premium quality products at affordable prices
+                with secure shopping and fast delivery.
+            </p>
+
+            <div class="footer-social">
+                <a href="404.html" >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CATEGORIES -->
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="shirt.html">Men's Fashion</a></li>
+                <li><a href="dress.html">Women's Fashion</a></li>
+                <li><a href="boy.html">Boys Wear</a></li>
+                <li><a href="girl.html">Girls Wear</a></li>
+                <li><a href="men-footwear.html">Men's Footwear</a></li>
+                <li><a href="women-footwear.html">Women's Footwear</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-column">
+
+            <h3>Contact Info</h3>
+
+            <ul class="footer-contact">
+
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Chennai, Tamil Nadu, India
+                </li>
+
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    +91 98765 43210
+                </li>
+
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    stackly@shopmart.com
+                </li>
+
+                <li>
+                    <i class="fas fa-clock"></i>
+                    Mon - Sat : 9:00 AM - 8:00 PM
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly ShopMart. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms & Conditions</a>
+            <a href="404.html">Refund Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

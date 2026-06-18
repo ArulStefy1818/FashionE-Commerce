@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-Commerce</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <a href="index.html" class="logo">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+        <form class="search-box" id="searchForm">
+    <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+    <i class="fas fa-search"></i>
+</form>
+
+        <div class="header-icons">
+            <a href="login.html">
+                <i class="far fa-user"></i>
+                <span>Login</span>
+            </a>
+
+            <a href="cart.html" class="cart-link">
+    <i class="fas fa-shopping-bag"></i>
+    <span>Bag</span>
+    <span id="cart-count">0</span>
+</a>
+        </div>
+
+    </div>
+
+
+<nav class="navbar">
+
+    <div class="close-btn">
+        <i class="fas fa-times"></i>
+    </div>
+
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="#">Men <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="shirt.html">Shirts</a>
+                <a href="jean.html">Jeans</a>
+                <a href="men-footwear.html">Footwear</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Women <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="dress.html">Dresses</a>
+                <a href="women-footwear.html">Footwear</a>
+                <a href="handbags.html">Handbags</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Kids <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="boy.html">Boys Wear</a>
+                <a href="girl.html">Girls Wear</a>
+            </div>
+        </div>
+
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- =========================
+ABOUT SECTION
+========================= -->
+
+<section class="about-section">
+
+    <!-- SECTION TITLE -->
+    <div class="about-title" data-aos="fade-up">
+        <h2>About Stackly Fashion</h2>
+        <p>Your one-stop destination for modern fashion, lifestyle, and trends</p>
+    </div>
+
+    <!-- ABOUT CONTENT -->
+    <div class="about-container">
+
+        <!-- IMAGE SIDE -->
+        <div class="about-image" data-aos="fade-right">
+            <img src="about-banner.webp" alt="About Fashion">
+        </div>
+
+        <!-- TEXT SIDE -->
+        <div class="about-content" data-aos="fade-left">
+
+            <h3>We Build Fashion That Defines You</h3>
+
+            <p>
+                Stackly Fashion is a modern e-commerce platform offering premium
+                quality clothing, footwear, and accessories for men, women, and kids.
+                We focus on style, comfort, and affordability.
+            </p>
+
+            <p>
+                Our mission is to bring the latest trends directly to your wardrobe
+                with a smooth and secure shopping experience. We believe fashion
+                should be simple, accessible, and expressive.
+            </p>
+
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Premium Quality Products</li>
+                <li><i class="fas fa-check-circle"></i> Fast & Secure Delivery</li>
+                <li><i class="fas fa-check-circle"></i> Easy Returns & Refunds</li>
+                <li><i class="fas fa-check-circle"></i> 24/7 Customer Support</li>
+            </ul>
+
+            <a href="404.html" class="about-btn">
+                Explore Collection <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+MISSION / VISION SECTION
+========================= -->
+
+<section class="about-mission-section">
+
+    <div class="mission-grid">
+
+        <div class="mission-card" data-aos="zoom-in">
+            <i class="fas fa-bullseye"></i>
+            <h3>Our Mission</h3>
+            <p>
+                To deliver high-quality fashion products that combine style,
+                comfort, and affordability for everyone.
+            </p>
+        </div>
+
+        <div class="mission-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="fas fa-eye"></i>
+            <h3>Our Vision</h3>
+            <p>
+                To become a leading global fashion platform offering the latest trends
+                with a seamless shopping experience.
+            </p>
+        </div>
+
+        <div class="mission-card" data-aos="zoom-in" data-aos-delay="400">
+            <i class="fas fa-heart"></i>
+            <h3>Our Values</h3>
+            <p>
+                Trust, quality, customer satisfaction, and innovation are at the core
+                of everything we do.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+WHY CHOOSE US
+========================= -->
+
+<section class="about-choose-section">
+
+    <div class="choose-title" data-aos="fade-up">
+        <h2>Why Choose Stackly Fashion?</h2>
+        <p>We don’t just sell fashion — we deliver experience</p>
+    </div>
+
+    <div class="choose-grid">
+
+        <div class="choose-box" data-aos="fade-up">
+            <i class="fas fa-truck-fast"></i>
+            <h3>Fast Delivery</h3>
+            <p>Quick shipping across India with real-time tracking.</p>
+        </div>
+
+        <div class="choose-box" data-aos="fade-up" data-aos-delay="150">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Secure Shopping</h3>
+            <p>100% safe payment gateway and secure checkout system.</p>
+        </div>
+
+        <div class="choose-box" data-aos="fade-up" data-aos-delay="300">
+            <i class="fas fa-tags"></i>
+            <h3>Best Prices</h3>
+            <p>Affordable fashion without compromising quality.</p>
+        </div>
+
+        <div class="choose-box" data-aos="fade-up" data-aos-delay="450">
+            <i class="fas fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Our support team is always ready to help you.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+STATS SECTION
+========================= -->
+
+<section class="about-stats">
+
+    <div class="stats-container">
+
+        <div class="stat-box" data-aos="fade-up">
+            <h2>10K+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="150">
+            <h2>5K+</h2>
+            <p>Products</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="300">
+            <h2>1K+</h2>
+            <p>Daily Orders</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="450">
+            <h2>24/7</h2>
+            <p>Support</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+TEAM SECTION
+========================= -->
+
+<section class="about-team-section">
+
+    <!-- TITLE -->
+    <div class="team-title" data-aos="fade-up">
+        <h2>Meet Our Creative Team</h2>
+        <p>The people behind Stackly Fashion success</p>
+    </div>
+
+    <!-- TEAM GRID -->
+    <div class="team-grid">
+
+        <!-- MEMBER 1 -->
+        <div class="team-card" data-aos="zoom-in">
+            <div class="team-img">
+                <img src="team1.webp" alt="Team Member">
+            </div>
+            <div class="team-info">
+                <h3>Arjun Kumar</h3>
+                <span>Founder & CEO</span>
+                <p>Leads vision and strategy for Stackly Fashion.</p>
+            </div>
+            <div class="team-social">
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- MEMBER 2 -->
+        <div class="team-card" data-aos="zoom-in" data-aos-delay="150">
+            <div class="team-img">
+                <img src="team2.webp" alt="Team Member">
+            </div>
+            <div class="team-info">
+                <h3>Priya Sharma</h3>
+                <span>Fashion Designer</span>
+                <p>Creates modern and trending fashion collections.</p>
+            </div>
+            <div class="team-social">
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- MEMBER 3 -->
+        <div class="team-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="team-img">
+                <img src="team3.webp" alt="Team Member">
+            </div>
+            <div class="team-info">
+                <h3>Rahul Verma</h3>
+                <span>Marketing Head</span>
+                <p>Handles branding and digital marketing growth.</p>
+            </div>
+            <div class="team-social">
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- MEMBER 4 -->
+        <div class="team-card" data-aos="zoom-in" data-aos-delay="450">
+            <div class="team-img">
+                <img src="team4.webp" alt="Team Member">
+            </div>
+            <div class="team-info">
+                <h3>Meera Nair</h3>
+                <span>Customer Support</span>
+                <p>Ensures smooth customer experience 24/7.</p>
+            </div>
+            <div class="team-social">
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================
+PROFESSIONAL FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <!-- NEWSLETTER -->
+
+    <div class="footer-newsletter">
+
+        <h3>Subscribe Newsletter</h3>
+
+        <p>
+            Get updates on new arrivals, exclusive offers,
+            and seasonal discounts.
+        </p>
+
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </div>
+
+
+    <div class="footer-container">
+
+        <!-- LOGO & ABOUT -->
+
+        <div class="footer-column footer-about">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, footwear, accessories, and lifestyle products.
+                We deliver premium quality products at affordable prices
+                with secure shopping and fast delivery.
+            </p>
+
+            <div class="footer-social">
+                <a href="404.html" >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CATEGORIES -->
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="shirt.html">Men's Fashion</a></li>
+                <li><a href="dress.html">Women's Fashion</a></li>
+                <li><a href="boy.html">Boys Wear</a></li>
+                <li><a href="girl.html">Girls Wear</a></li>
+                <li><a href="men-footwear.html">Men's Footwear</a></li>
+                <li><a href="women-footwear.html">Women's Footwear</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-column">
+
+            <h3>Contact Info</h3>
+
+            <ul class="footer-contact">
+
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Chennai, Tamil Nadu, India
+                </li>
+
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    +91 98765 43210
+                </li>
+
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    stackly@shopmart.com
+                </li>
+
+                <li>
+                    <i class="fas fa-clock"></i>
+                    Mon - Sat : 9:00 AM - 8:00 PM
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly ShopMart. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms & Conditions</a>
+            <a href="404.html">Refund Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

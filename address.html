@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="customer-dashboard.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customer-dashboard.html">
+                <i class="fas fa-home"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="myorder.html">
+                <i class="fas fa-shopping-bag"></i>
+                My Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">
+                <i class="fas fa-heart"></i>
+                Wishlist
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="address.html">
+                <i class="fas fa-map-marker-alt"></i>
+                Addresses
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Customer Dashboard</h2>
+
+        <div class="customer-profile">
+    <i class="fas fa-user-circle"></i>
+    <span id="customerEmail"></span>
+</div>
+
+    </div>
+
+    <!-- =========================
+ADDRESS SECTION
+========================= -->
+
+<div class="address-section">
+
+    <div class="section-header">
+
+        <h3>My Addresses</h3>
+
+        <button class="add-address-btn">
+            <i class="fas fa-plus"></i>
+            Add New Address
+        </button>
+
+    </div>
+
+    <div class="address-grid">
+
+        <!-- ADDRESS 1 -->
+        <div class="address-card">
+
+            <div class="address-type">
+                <span>Home</span>
+            </div>
+
+            <h4>John Doe</h4>
+
+            <p>
+                No.12, Anna Nagar,<br>
+                Chennai, Tamil Nadu - 600040
+            </p>
+
+            <p>
+                📞 +91 98765 43210
+            </p>
+
+            <div class="address-actions">
+
+                <button class="edit-btn">
+                    <i class="fas fa-pen"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ADDRESS 2 -->
+        <div class="address-card">
+
+            <div class="address-type office">
+                <span>Office</span>
+            </div>
+
+            <h4>John Doe</h4>
+
+            <p>
+                Tech Park, OMR Road,<br>
+                Chennai, Tamil Nadu - 600096
+            </p>
+
+            <p>
+                📞 +91 98765 43210
+            </p>
+
+            <div class="address-actions">
+
+                <button class="edit-btn">
+                    <i class="fas fa-pen"></i>
+                    Edit
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+</html>

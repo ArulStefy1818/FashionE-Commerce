@@ -1,0 +1,3665 @@
+/* =========================
+MEN'S SHIRT PAGE BANNER
+========================= */
+
+.page-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('shirt-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Dark Overlay */
+
+.banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+/* Content */
+
+.banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+    animation: fadeUp 1s ease;
+}
+
+/* Tag */
+
+.banner-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: 20px;
+}
+
+/* Heading */
+
+.banner-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 5px 15px rgba(0,0,0,.3);
+}
+
+/* Paragraph */
+
+.banner-content p{
+    color: #f5f5f5;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Button */
+
+.banner-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: #ff3f6c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .4s ease;
+}
+
+.banner-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255,63,108,.4);
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media(max-width:992px){
+
+    .page-banner{
+        height: 700px;
+    }
+
+    .banner-content h1{
+        font-size: 48px;
+    }
+
+    .banner-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media(max-width:768px){
+
+    .page-banner{
+        height: 700px;
+        padding: 20px;
+    }
+
+    .banner-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+
+    .banner-content h1{
+        font-size: 34px;
+        margin-bottom: 12px;
+    }
+
+    .banner-content p{
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .banner-btn{
+        padding: 12px 28px;
+        font-size: 14px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+    .page-banner{
+        height: 700px;
+    }
+
+    .banner-content h1{
+        font-size: 28px;
+    }
+
+    .banner-content p{
+        font-size: 13px;
+    }
+
+    .banner-btn{
+        width: 100%;
+        justify-content: center;
+        max-width: 220px;
+    }
+}
+
+/* =========================
+MEN'S JEANS PAGE BANNER
+========================= */
+
+.jeans-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('jean-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* DARK OVERLAY */
+
+.jeans-banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* 👈 add transparency */
+}
+
+/* CONTENT */
+
+.jeans-banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+    animation: denimFadeUp 1s ease;
+}
+
+/* TAG */
+
+.jeans-banner-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(255,63,108,.4);
+}
+
+/* HEADING */
+
+.jeans-banner-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,.4);
+}
+
+/* PARAGRAPH */
+
+.jeans-banner-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* OPTIONAL BUTTON */
+
+.jeans-banner-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: #ff3f6c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .4s ease;
+}
+
+.jeans-banner-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255,63,108,.4);
+}
+
+/* ANIMATION */
+
+@keyframes denimFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+/* =========================
+TABLET VIEW
+========================= */
+@media (max-width: 992px) {
+
+    .jeans-banner {
+        height: 700px;
+    }
+
+    .jeans-banner-content h1 {
+        font-size: 42px;
+    }
+
+    .jeans-banner-content p {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+@media (max-width: 768px) {
+
+    .jeans-banner {
+        height: auto;
+        min-height: 700px;
+        padding: 60px 20px;
+    }
+
+    .jeans-banner-content {
+        max-width: 100%;
+    }
+
+    .jeans-banner-tag {
+        font-size: 12px;
+        padding: 8px 16px;
+    }
+
+    .jeans-banner-content h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .jeans-banner-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .jeans-banner-btn {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+@media (max-width: 480px) {
+
+    .jeans-banner {
+        min-height: 700px;
+        padding: 50px 15px;
+    }
+
+    .jeans-banner-content h1 {
+        font-size: 24px;
+    }
+
+    .jeans-banner-content p {
+        font-size: 13px;
+    }
+
+    .jeans-banner-btn {
+        width: 100%;
+        max-width: 200px;
+        justify-content: center;
+    }
+}
+
+/* =========================
+MEN'S FOOTWEAR BANNER
+========================= */
+
+.footwear-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('footwear-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* DARK OVERLAY */
+
+.footwear-banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* CONTENT */
+
+.footwear-banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+    animation: footwearFadeUp 1s ease;
+}
+
+/* TAG */
+
+.footwear-banner-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(255,63,108,.4);
+}
+
+/* HEADING */
+
+.footwear-banner-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,.4);
+}
+
+/* PARAGRAPH */
+
+.footwear-banner-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.footwear-banner-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: #ff3f6c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .4s ease;
+}
+
+.footwear-banner-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255,63,108,.4);
+}
+
+/* ANIMATION */
+
+@keyframes footwearFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+MEN'S FOOTWEAR BANNER
+========================= */
+
+.footwear-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('footwear-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* DARK OVERLAY */
+.footwear-banner .banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    z-index: 1;
+}
+
+/* CONTENT */
+.footwear-banner .banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+    animation: footwearFadeUp 1s ease forwards;
+}
+
+/* TAG */
+.footwear-banner .banner-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(255,63,108,.4);
+    animation: fadeIn 1.2s ease;
+}
+
+/* HEADING */
+.footwear-banner h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,.5);
+    animation: slideUp 1s ease;
+}
+
+/* PARAGRAPH */
+.footwear-banner p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 0;
+    animation: fadeIn 1.4s ease;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes footwearFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media (max-width: 992px){
+    .footwear-banner{
+        height: 600px;
+    }
+
+    .footwear-banner h1{
+        font-size: 45px;
+    }
+
+    .footwear-banner p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+    .footwear-banner{
+        height: auto;
+        min-height: 650px;
+        padding: 60px 20px;
+    }
+
+    .footwear-banner h1{
+        font-size: 30px;
+    }
+
+    .footwear-banner p{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .footwear-banner .banner-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+    .footwear-banner{
+        min-height: 600px;
+        padding: 50px 15px;
+    }
+
+    .footwear-banner h1{
+        font-size: 24px;
+    }
+
+    .footwear-banner p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+WOMEN'S DRESS BANNER
+========================= */
+
+.womens-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('dress-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Overlay */
+.womens-banner .banner-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+/* Content */
+.womens-banner .banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+    animation: fadeUp 1s ease;
+}
+
+/* Tag */
+.womens-banner .banner-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Heading */
+.womens-banner h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+.womens-banner p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 992px){
+    .womens-banner{
+        height: 600px;
+    }
+
+    .womens-banner h1{
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 768px){
+    .womens-banner{
+        min-height: 650px;
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .womens-banner h1{
+        font-size: 30px;
+    }
+
+    .womens-banner p{
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px){
+    .womens-banner h1{
+        font-size: 24px;
+    }
+
+    .womens-banner p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+WOMEN FOOTWEAR HERO BANNER
+========================= */
+
+.women-footwear-hero{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('women-footwear-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* OVERLAY */
+.women-footwear-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+/* CONTENT */
+.women-footwear-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+    animation: womenFootwearFadeUp 1s ease;
+}
+
+/* TAG */
+.women-footwear-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(255,63,108,0.3);
+    animation: pulseTag 2s infinite;
+}
+
+/* HEADING */
+.women-footwear-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+/* PARAGRAPH */
+.women-footwear-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes womenFootwearFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseTag{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.05);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media (max-width: 992px){
+
+    .women-footwear-hero{
+        height: 600px;
+    }
+
+    .women-footwear-content h1{
+        font-size: 48px;
+    }
+
+    .women-footwear-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .women-footwear-hero{
+        height: auto;
+        min-height: 650px;
+        padding: 60px 20px;
+    }
+
+    .women-footwear-content h1{
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .women-footwear-content p{
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .women-footwear-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .women-footwear-hero{
+        min-height: 600px;
+        padding: 50px 15px;
+    }
+
+    .women-footwear-content h1{
+        font-size: 24px;
+    }
+
+    .women-footwear-content p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+HANDBAGS HERO BANNER
+========================= */
+
+.handbags-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('handbag-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* OVERLAY */
+.handbags-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+/* CONTENT */
+.handbags-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+    animation: handbagsFadeUp 1s ease;
+}
+
+/* TAG */
+.handbags-tag{
+    display: inline-block;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(255,63,108,0.3);
+    animation: handbagsPulse 2s infinite;
+}
+
+/* HEADING */
+.handbags-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+/* PARAGRAPH */
+.handbags-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes handbagsFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes handbagsPulse{
+    0%{ transform: scale(1); }
+    50%{ transform: scale(1.05); }
+    100%{ transform: scale(1); }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media (max-width: 992px){
+
+    .handbags-banner{
+        height: 600px;
+    }
+
+    .handbags-content h1{
+        font-size: 48px;
+    }
+
+    .handbags-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .handbags-banner{
+        height: auto;
+        min-height: 650px;
+        padding: 60px 20px;
+    }
+
+    .handbags-content h1{
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .handbags-content p{
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .handbags-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .handbags-banner{
+        min-height: 600px;
+        padding: 50px 15px;
+    }
+
+    .handbags-content h1{
+        font-size: 24px;
+    }
+
+    .handbags-content p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+HANDBAG SECTION (FIXED)
+========================= */
+
+.handbag-section{
+    padding:80px 5%;
+    background:#111;
+}
+
+/* TITLE */
+.handbag-section .section-title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.handbag-section .section-title h2{
+    font-size:42px;
+    color:#fff;
+    font-weight:700;
+    margin-bottom:10px;
+    animation:fadeUp .8s ease;
+}
+
+.handbag-section .section-title p{
+    color:#ccc;
+    font-size:16px;
+    animation:fadeUp 1s ease;
+}
+
+/* VIEW ALL BUTTON */
+.handbag-section .view-more-wrapper{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.handbag-section .view-more-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s ease;
+}
+
+.handbag-section .view-more-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+    transform:translateY(-4px);
+}
+
+/* GRID (IMPORTANT FIX) */
+.handbag-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    align-items:stretch;
+}
+
+/* CARD (FIX ALIGNMENT ISSUE HERE) */
+.handbag-card{
+    background:#1a1a1a;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.4s ease;
+    display:flex;
+    flex-direction:column;
+    height:100%;
+}
+
+.handbag-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(255,63,108,.25);
+}
+
+/* IMAGE FIX (same height for all cards) */
+.handbag-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    display:block;
+    transition:.5s ease;
+}
+
+.handbag-card:hover img{
+    transform:scale(1.08);
+}
+
+/* INFO SECTION FIX */
+.handbag-info{
+    padding:15px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+}
+
+/* TITLE */
+.handbag-info h3{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:6px;
+}
+
+/* DESCRIPTION */
+.handbag-info p{
+    color:#aaa;
+    font-size:13px;
+    margin-bottom:12px;
+    flex:1;
+}
+
+/* PRICE */
+.handbag-price{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:15px;
+}
+
+.handbag-new-price{
+    color:#ff3f6c;
+    font-size:20px;
+    font-weight:700;
+}
+
+.handbag-old-price{
+    color:#777;
+    font-size:13px;
+    text-decoration:line-through;
+}
+
+/* BUTTON FIX */
+.handbag-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#ff3f6c;
+    color:#fff;
+    padding:10px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+    margin-top:auto;
+}
+
+.handbag-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+}
+
+/* BADGE */
+.handbag-badge{
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:#ff3f6c;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:600;
+}
+
+/* =========================
+TABLET FIX
+========================= */
+
+@media(max-width:992px){
+    .handbag-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* =========================
+MOBILE FIX
+========================= */
+
+@media(max-width:768px){
+    .handbag-section{
+        padding:60px 15px;
+    }
+
+    .handbag-section .section-title h2{
+        font-size:30px;
+    }
+
+    .handbag-section .section-title p{
+        font-size:14px;
+    }
+
+    .handbag-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .handbag-card img{
+        height:170px;
+    }
+
+    .handbag-info{
+        padding:10px;
+    }
+
+    .handbag-info h3{
+        font-size:14px;
+    }
+
+    .handbag-info p{
+        display:none;
+    }
+
+    .handbag-new-price{
+        font-size:16px;
+    }
+
+    .handbag-btn{
+        font-size:12px;
+        padding:8px;
+    }
+}
+
+/* SMALL MOBILE */
+@media(max-width:480px){
+    .handbag-grid{
+        grid-template-columns:1fr;
+    }
+
+    .handbag-card img{
+        height:200px;
+    }
+}
+
+/* =========================
+BOY KIDS HERO BANNER
+========================= */
+
+.boy-kids-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('boy-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* OVERLAY */
+.boy-kids-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+/* CONTENT */
+.boy-kids-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+    animation: boyKidsFadeUp 1s ease;
+}
+
+/* TAG */
+.boy-kids-tag{
+    display: inline-block;
+    background: #ff3f6c; /* blue theme for kids */
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(255,63,108,0.3);
+    animation: boyKidsPulse 2s infinite;
+}
+
+/* HEADING */
+.boy-kids-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+/* PARAGRAPH */
+.boy-kids-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes boyKidsFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes boyKidsPulse{
+    0%{ transform: scale(1); }
+    50%{ transform: scale(1.05); }
+    100%{ transform: scale(1); }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media (max-width: 992px){
+
+    .boy-kids-banner{
+        height: 600px;
+    }
+
+    .boy-kids-content h1{
+        font-size: 45px;
+    }
+
+    .boy-kids-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .boy-kids-banner{
+        height: auto;
+        min-height: 650px;
+        padding: 60px 20px;
+    }
+
+    .boy-kids-content h1{
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .boy-kids-content p{
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .boy-kids-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .boy-kids-banner{
+        min-height: 600px;
+        padding: 50px 15px;
+    }
+
+    .boy-kids-content h1{
+        font-size: 24px;
+    }
+
+    .boy-kids-content p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+GIRL KIDS HERO BANNER
+========================= */
+
+.girl-kids-banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background: url('girl-banner.webp') center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* OVERLAY */
+.girl-kids-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+/* CONTENT */
+.girl-kids-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+    animation: girlKidsFadeUp 1s ease;
+}
+
+/* TAG */
+.girl-kids-tag{
+    display: inline-block;
+    background: #ff3f6c; /* same theme color */
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(255,63,108,0.3);
+    animation: girlKidsPulse 2s infinite;
+}
+
+/* HEADING */
+.girl-kids-content h1{
+    font-size: 65px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+/* PARAGRAPH */
+.girl-kids-content p{
+    color: #eaeaea;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes girlKidsFadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes girlKidsPulse{
+    0%{ transform: scale(1); }
+    50%{ transform: scale(1.05); }
+    100%{ transform: scale(1); }
+}
+
+/* =========================
+TABLET VIEW
+========================= */
+
+@media (max-width: 992px){
+
+    .girl-kids-banner{
+        height: 600px;
+    }
+
+    .girl-kids-content h1{
+        font-size: 45px;
+    }
+
+    .girl-kids-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .girl-kids-banner{
+        height: auto;
+        min-height: 650px;
+        padding: 60px 20px;
+    }
+
+    .girl-kids-content h1{
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .girl-kids-content p{
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .girl-kids-tag{
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .girl-kids-banner{
+        min-height: 600px;
+        padding: 50px 15px;
+    }
+
+    .girl-kids-content h1{
+        font-size: 24px;
+    }
+
+    .girl-kids-content p{
+        font-size: 13px;
+    }
+}
+
+/* =========================
+ABOUT SECTION
+========================= */
+
+.about-section{
+    padding:200px 5%;
+    background:#111;
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+}
+
+/* subtle background glow effect */
+.about-section::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:#ff3f6c;
+    filter:blur(140px);
+    opacity:0.15;
+    top:-100px;
+    left:-100px;
+    animation:glowMove 8s infinite alternate;
+}
+
+@keyframes glowMove{
+    from{ transform:translate(0,0); }
+    to{ transform:translate(120px,80px); }
+}
+
+
+/* =========================
+SECTION TITLE
+========================= */
+
+.about-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.about-title h2{
+    font-size:45px;
+    font-weight:800;
+    margin-bottom:10px;
+    position:relative;
+    display:inline-block;
+    animation:fadeDown 1s ease;
+}
+
+.about-title h2::after{
+    content:"";
+    width:60%;
+    height:4px;
+    background:#ff3f6c;
+    position:absolute;
+    bottom:-10px;
+    left:50%;
+    transform:translateX(-50%);
+    border-radius:10px;
+}
+
+.about-title p{
+    color:#ccc;
+    font-size:16px;
+    margin-top:15px;
+    animation:fadeUp 1.2s ease;
+}
+
+/* =========================
+ABOUT CONTAINER
+========================= */
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+/* =========================
+IMAGE SIDE
+========================= */
+
+.about-image{
+    flex:1;
+    position:relative;
+    animation:slideLeft 1s ease;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+    transition:0.5s ease;
+}
+
+/* floating animation */
+.about-image img:hover{
+    transform:scale(1.05) rotate(1deg);
+}
+
+/* decorative border glow */
+.about-image::before{
+    content:"";
+    position:absolute;
+    inset:-10px;
+    border:2px solid #ff3f6c;
+    border-radius:25px;
+    opacity:0.3;
+    animation:pulseBorder 2.5s infinite;
+}
+
+@keyframes pulseBorder{
+    0%{ transform:scale(1); opacity:0.3; }
+    50%{ transform:scale(1.02); opacity:0.6; }
+    100%{ transform:scale(1); opacity:0.3; }
+}
+
+/* =========================
+CONTENT SIDE
+========================= */
+
+.about-content{
+    flex:1;
+    animation:slideRight 1s ease;
+}
+
+.about-content h3{
+    font-size:32px;
+    margin-bottom:15px;
+    font-weight:700;
+    color:#fff;
+}
+
+.about-content p{
+    color:#ccc;
+    font-size:15px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* =========================
+LIST STYLE
+========================= */
+
+.about-content ul{
+    list-style:none;
+    margin:20px 0;
+}
+
+.about-content ul li{
+    margin-bottom:12px;
+    font-size:15px;
+    color:#ddd;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:0.3s ease;
+}
+
+.about-content ul li i{
+    color:#ff3f6c;
+    font-size:18px;
+}
+
+.about-content ul li:hover{
+    transform:translateX(8px);
+    color:#fff;
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.about-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    margin-top:20px;
+    padding:14px 30px;
+    background:#ff3f6c;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.4s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+/* shine effect */
+.about-btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,0.3),transparent);
+    transition:0.5s;
+}
+
+.about-btn:hover::before{
+    left:100%;
+}
+
+.about-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(255,63,108,0.3);
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes fadeUp{
+    from{ opacity:0; transform:translateY(40px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+@keyframes fadeDown{
+    from{ opacity:0; transform:translateY(-40px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+@keyframes slideLeft{
+    from{ opacity:0; transform:translateX(-60px); }
+    to{ opacity:1; transform:translateX(0); }
+}
+
+@keyframes slideRight{
+    from{ opacity:0; transform:translateX(60px); }
+    to{ opacity:1; transform:translateX(0); }
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-title h2{
+        font-size:36px;
+    }
+
+    .about-content h3{
+        font-size:26px;
+    }
+
+    .about-content ul{
+        text-align:left;
+        display:inline-block;
+    }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .about-section{
+        padding:200px 15px;
+    }
+
+    .about-title h2{
+        font-size:28px;
+    }
+
+    .about-title p{
+        font-size:14px;
+    }
+
+    .about-content p{
+        font-size:14px;
+    }
+
+    .about-content h3{
+        font-size:22px;
+    }
+
+    .about-btn{
+        width:100%;
+        justify-content:center;
+        max-width:250px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+    .about-title h2{
+        font-size:24px;
+    }
+
+    .about-content ul li{
+        font-size:13px;
+    }
+}
+
+/* =========================
+MISSION / VISION SECTION
+========================= */
+
+.about-mission-section{
+    padding:80px 5%;
+    background:#0f0f0f;
+}
+
+.mission-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.mission-card{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.mission-card i{
+    font-size:35px;
+    color:#ff3f6c;
+    margin-bottom:15px;
+    transition:0.4s ease;
+}
+
+.mission-card h3{
+    color:#fff;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.mission-card p{
+    color:#aaa;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.mission-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(255,63,108,0.25);
+}
+
+.mission-card:hover i{
+    transform:scale(1.2) rotate(8deg);
+}
+
+/* glow animation */
+.mission-card::before{
+    content:"";
+    position:absolute;
+    top:-50%;
+    left:-50%;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle, rgba(255,63,108,0.1), transparent 70%);
+    transform:rotate(0deg);
+    transition:0.6s;
+    opacity:0;
+}
+
+.mission-card:hover::before{
+    opacity:1;
+}
+
+/* =========================
+WHY CHOOSE US SECTION
+========================= */
+
+.about-choose-section{
+    padding:80px 5%;
+    background:#111;
+}
+
+.choose-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.choose-title h2{
+    font-size:40px;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.choose-title p{
+    color:#aaa;
+    font-size:15px;
+}
+
+.choose-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.choose-box{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s ease;
+}
+
+.choose-box i{
+    font-size:30px;
+    color:#ff3f6c;
+    margin-bottom:12px;
+}
+
+.choose-box h3{
+    color:#fff;
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.choose-box p{
+    color:#aaa;
+    font-size:13px;
+    line-height:1.6;
+}
+
+.choose-box:hover{
+    transform:translateY(-8px);
+    background:#151515;
+    box-shadow:0 10px 30px rgba(255,63,108,0.15);
+}
+
+/* =========================
+STATS SECTION
+========================= */
+
+.about-stats{
+    padding:80px 5%;
+    background:linear-gradient(135deg,#111,#1a1a1a);
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+.stat-box{
+    padding:30px;
+    border-radius:15px;
+    background:#1a1a1a;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s ease;
+}
+
+.stat-box h2{
+    font-size:40px;
+    color:#ff3f6c;
+    margin-bottom:5px;
+    font-weight:800;
+}
+
+.stat-box p{
+    color:#aaa;
+    font-size:14px;
+}
+
+.stat-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(255,63,108,0.2);
+}
+
+/* =========================
+RESPONSIVE DESIGN
+========================= */
+
+/* TABLET */
+@media(max-width:992px){
+
+    .mission-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .choose-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stats-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .about-mission-section,
+    .about-choose-section,
+    .about-stats{
+        padding:60px 15px;
+    }
+
+    .mission-grid,
+    .choose-grid,
+    .stats-container{
+        grid-template-columns:1fr;
+    }
+
+    .choose-title h2{
+        font-size:28px;
+    }
+
+    .stat-box h2{
+        font-size:32px;
+    }
+}
+
+/* SMALL MOBILE */
+@media(max-width:480px){
+
+    .mission-card,
+    .choose-box,
+    .stat-box{
+        padding:20px;
+    }
+
+    .choose-title h2{
+        font-size:24px;
+    }
+}
+
+/* =========================
+TEAM SECTION
+========================= */
+
+.about-team-section{
+    padding:80px 5%;
+    background:#0f0f0f;
+}
+
+.team-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.team-title h2{
+    font-size:42px;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.team-title p{
+    color:#aaa;
+    font-size:16px;
+}
+
+/* GRID */
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* CARD */
+
+.team-card{
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.4s ease;
+    position:relative;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,63,108,0.2);
+}
+
+/* IMAGE */
+
+.team-img{
+    width:100%;
+    height:260px;
+    overflow:hidden;
+}
+
+.team-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s ease;
+}
+
+.team-card:hover .team-img img{
+    transform:scale(1.1);
+}
+
+/* INFO */
+
+.team-info{
+    padding:20px;
+}
+
+.team-info h3{
+    color:#fff;
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+.team-info span{
+    color:#ff3f6c;
+    font-size:14px;
+    display:block;
+    margin-bottom:10px;
+}
+
+.team-info p{
+    color:#bbb;
+    font-size:13px;
+    line-height:1.6;
+}
+
+/* SOCIAL */
+
+/* =========================
+TEAM SOCIAL - ANIMATED ICONS
+========================= */
+
+.team-social{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    padding-bottom:20px;
+}
+
+/* ICON BASE */
+.team-social a{
+    width:38px;
+    height:38px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#222;
+    color:#fff;
+    font-size:15px;
+    position:relative;
+    overflow:hidden;
+    transition:all 0.4s ease;
+    transform:translateY(0);
+}
+
+/* ICON HOVER LIFT */
+.team-social a:hover{
+    transform:translateY(-6px) scale(1.1);
+    color:#fff;
+    box-shadow:0 10px 25px rgba(255,63,108,0.35);
+}
+
+/* PINK GLOW WAVE EFFECT */
+.team-social a::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#ff3f6c,#ff6b81);
+    top:100%;
+    left:0;
+    transition:0.4s ease;
+    z-index:0;
+}
+
+.team-social a:hover::before{
+    top:0;
+}
+
+/* KEEP ICON ABOVE BACKGROUND */
+.team-social a i{
+    position:relative;
+    z-index:1;
+    transition:transform 0.4s ease;
+}
+
+/* ICON ROTATE ON HOVER */
+.team-social a:hover i{
+    transform:rotate(360deg);
+}
+
+/* INDIVIDUAL BRAND COLORS ON HOVER (OPTIONAL STYLE) */
+.team-social a:hover .fa-facebook-f{
+    color:#fff;
+}
+
+.team-social a:hover .fa-instagram{
+    color:#fff;
+}
+
+.team-social a:hover .fa-linkedin-in{
+    color:#fff;
+}
+
+/* FLOAT ANIMATION (SOFT PULSE) */
+@keyframes floatIcon{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-3px);
+    }
+}
+
+/* subtle continuous animation */
+.team-social a{
+    animation:floatIcon 3s ease-in-out infinite;
+}
+
+.team-social a:nth-child(2){
+    animation-delay:0.2s;
+}
+
+.team-social a:nth-child(3){
+    animation-delay:0.4s;
+}
+/* =========================
+ANIMATION BORDER EFFECT
+========================= */
+
+.team-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:20px;
+    padding:2px;
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite:exclude;
+    opacity:0;
+    transition:.4s;
+}
+
+.team-card:hover::before{
+    opacity:1;
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+    .team-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .about-team-section{
+        padding:60px 15px;
+    }
+
+    .team-title h2{
+        font-size:28px;
+    }
+
+    .team-grid{
+        grid-template-columns:1fr;
+    }
+
+    .team-img{
+        height:220px;
+    }
+}
+
+/* =========================
+BLOG HEADER SECTION
+========================= */
+
+.blog-header-section{
+    padding:200px 5% 50px;
+    text-align:center;
+
+    /* BACKGROUND IMAGE */
+    background: 
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("blog-banner.webp");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:#fff;
+    position:relative;
+}
+
+/* CONTENT */
+.blog-header-content{
+    max-width:800px;
+    margin:auto;
+}
+
+/* SMALL LABEL */
+.blog-subtitle{
+    display:inline-block;
+    padding:6px 15px;
+    background:#ff3f6c;
+    color:#fff;
+    font-size:13px;
+    border-radius:30px;
+    margin-bottom:15px;
+    animation:fadeInDown 1s ease;
+}
+
+/* MAIN HEADING */
+.blog-header-content h2{
+    font-size:45px;
+    color:#fff;
+    margin-bottom:15px;
+    animation:fadeUp 1s ease;
+}
+
+/* PARAGRAPH */
+.blog-header-content p{
+    color:#bbb;
+    font-size:16px;
+    line-height:1.8;
+    animation:fadeUp 1.2s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeInDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* =========================
+GLOBAL MOBILE FIX (IMPORTANT)
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* =========================
+TABLET VIEW (1024px)
+========================= */
+
+
+.blog-section{
+    padding:80px 5%;
+    background:#0d0d0d;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.blog-card{
+    background:#1a1a1a;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s ease;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,63,108,.2);
+}
+
+.blog-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.blog-card:hover img{
+    transform:scale(1.1);
+}
+
+.blog-content{
+    padding:18px;
+}
+
+.blog-content span{
+    color:#ff3f6c;
+    font-size:12px;
+    font-weight:600;
+}
+
+.blog-content h3{
+    color:#fff;
+    margin:8px 0;
+}
+
+.blog-content p{
+    color:#aaa;
+    font-size:14px;
+    line-height:1.5;
+}
+
+.blog-content a{
+    display:inline-block;
+    margin-top:10px;
+    color:#fff;
+    background:#ff3f6c;
+    padding:8px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.blog-content a:hover{
+    background:#fff;
+    color:#ff3f6c;
+}
+
+.featured-blog{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 5%;
+    gap:40px;
+    background:#111;
+}
+
+.featured-content{
+    flex:1;
+}
+
+.featured-content h2{
+    color:#ff3f6c;
+}
+
+.featured-content h3{
+    font-size:32px;
+    color:#fff;
+    margin:10px 0;
+}
+
+.featured-content p{
+    color:#ccc;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.featured-content a{
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+.featured-image img{
+    width:100%;
+    border-radius:20px;
+    animation:float 4s infinite ease-in-out;
+}
+
+/* =========================
+RESPONSIVE FIX (FINAL CLEAN)
+========================= */
+
+@media (max-width: 1024px) {
+
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .featured-blog {
+        flex-wrap: wrap;
+        gap: 25px;
+        padding: 60px 5%;
+    }
+
+    .featured-content h3 {
+        font-size: 26px;
+    }
+}
+
+/* =========================
+MOBILE VIEW (768px)
+========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER SECTION */
+    .blog-header-section {
+        padding: 200px 15px 40px;
+        text-align: center;
+    }
+
+    .blog-header-content h2 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .blog-header-content p {
+        font-size: 14px;
+    }
+
+    /* BLOG GRID */
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    /* BLOG CARD */
+    .blog-card {
+        width: 100%;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    .blog-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .blog-content {
+        padding: 14px;
+    }
+
+    .blog-content span {
+        font-size: 11px;
+    }
+
+    .blog-content h3 {
+        font-size: 16px;
+        margin: 6px 0;
+    }
+
+    .blog-content p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .blog-content a {
+        padding: 7px 14px;
+        font-size: 13px;
+        border-radius: 18px;
+    }
+
+    /* FEATURED BLOG */
+    .featured-blog {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 15px;
+        gap: 20px;
+    }
+
+    .featured-content h3 {
+        font-size: 20px;
+    }
+
+    .featured-content p {
+        font-size: 14px;
+    }
+
+    .featured-image img {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 14px;
+    }
+}
+
+/* =========================
+SMALL MOBILE (480px)
+========================= */
+
+@media (max-width: 480px) {
+
+    .blog-header-section {
+        padding: 200px 12px 35px;
+    }
+
+    .blog-header-content h2 {
+        font-size: 20px;
+    }
+
+    .blog-header-content p {
+        font-size: 13px;
+    }
+
+    .blog-card img {
+        height: 160px;
+    }
+
+    .blog-content h3 {
+        font-size: 15px;
+    }
+
+    .blog-content p {
+        font-size: 12px;
+    }
+
+    .featured-content h3 {
+        font-size: 18px;
+    }
+
+    .blog-content a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.contact-header-section{
+    padding:180px 5% 60px;
+    text-align:center;
+    background:#0f0f0f;
+    position:relative;
+    overflow:hidden;
+}
+
+/* OPTIONAL BACKGROUND IMAGE */
+.contact-header-section{
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("contact-banner.webp");
+    background-size:cover;
+    background-position:center;
+}
+
+/* CONTENT */
+.contact-header-content{
+    max-width:750px;
+    margin:auto;
+}
+
+/* SUBTITLE */
+.contact-subtitle{
+    display:inline-block;
+    padding:6px 15px;
+    background:#ff3f6c;
+    color:#fff;
+    font-size:13px;
+    border-radius:30px;
+    margin-bottom:15px;
+    animation:fadeInDown 1s ease;
+}
+
+/* HEADING */
+.contact-header-content h2{
+    font-size:45px;
+    color:#fff;
+    margin-bottom:15px;
+    animation:fadeUp 1s ease;
+}
+
+/* TEXT */
+.contact-header-content p{
+    color:#bbb;
+    font-size:16px;
+    line-height:1.8;
+    animation:fadeUp 1.2s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeInDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.contact-section{
+    padding:80px 5%;
+    background:#0f0f0f;
+}
+
+.contact-container{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* LEFT INFO */
+.contact-info{
+    flex:1;
+    min-width:300px;
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:18px;
+    color:#fff;
+}
+
+.contact-info h3{
+    margin-bottom:20px;
+}
+
+.info-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+    padding:10px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.info-box i{
+    color:#ff3f6c;
+    font-size:20px;
+}
+
+.info-box:hover{
+    background:#222;
+    transform:translateX(5px);
+}
+
+/* FORM */
+.contact-form{
+    flex:1;
+    min-width:300px;
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:18px;
+}
+
+.contact-form h3{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+.contact-form textarea{
+    min-height:120px;
+    resize:none;
+}
+
+.contact-form button{
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#fff;
+    color:#ff3f6c;
+}
+
+.map-section{
+    padding:80px 5%;
+    text-align:center;
+    background:#111;
+    color:#fff;
+}
+
+.map-section h2{
+    margin-bottom:20px;
+}
+
+.faq-section{
+    padding:80px 5%;
+    background:#0f0f0f;
+    color:#fff;
+    text-align:center;
+}
+
+.faq-box{
+    max-width:800px;
+    margin:auto;
+    text-align:left;
+}
+
+.faq-item{
+    background:#1a1a1a;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.faq-item:hover{
+    transform:translateY(-5px);
+    background:#222;
+}
+
+.faq-item h3{
+    color:#ff3f6c;
+}
+
+.faq-section h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 30px;
+    position: relative;
+    display: inline-block;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* decorative underline */
+.faq-section h2::after{
+    content: "";
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(90deg, #ff3f6c, #ff6b81);
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    border-radius: 10px;
+    animation: lineExpand 1s ease;
+}
+
+/* animation */
+@keyframes lineExpand{
+    from{
+        width: 0;
+        opacity: 0;
+    }
+    to{
+        width: 60%;
+        opacity: 1;
+    }
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+/* =========================
+TABLET FIX (better spacing)
+========================= */
+@media (max-width: 1024px) {
+
+    .contact-container {
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+    }
+
+    .faq-section {
+        padding: 70px 4%;
+    }
+}
+
+/* =========================
+TABLET + LARGE MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    /* HEADER SECTION FIX */
+    .contact-header-section {
+        padding: 200px 15px 40px;
+    }
+
+    .contact-header-content h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .contact-header-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* STACK LAYOUT */
+    .contact-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    /* FORM FIX */
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    /* MAP FIX */
+    .map-section {
+        padding: 50px 4%;
+    }
+
+    .map-section h2 {
+        font-size: 22px;
+    }
+
+    .map-section iframe {
+        height: 260px;
+        border-radius: 12px;
+    }
+
+    /* FAQ FIX */
+    .faq-section {
+        padding: 50px 4%;
+    }
+
+    .faq-section h2 {
+        font-size: 22px;
+    }
+
+    .faq-item {
+        padding: 14px;
+    }
+
+    .faq-item h3 {
+        font-size: 16px;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+}
+
+/* =========================
+SMALL MOBILE (VERY IMPORTANT FIX)
+========================= */
+@media (max-width: 480px) {
+
+    .contact-header-section {
+        padding: 200px 12px 30px;
+    }
+
+    .contact-header-content h2 {
+        font-size: 22px;
+    }
+
+    .contact-header-content p {
+        font-size: 13px;
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+        font-size: 18px;
+    }
+
+    .info-box {
+        flex-direction: row;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .info-box i {
+        font-size: 16px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 13px;
+    }
+
+    .contact-form button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .map-section iframe {
+        height: 220px;
+    }
+
+    .faq-section h2 {
+        font-size: 20px;
+    }
+
+    .faq-item {
+        padding: 12px;
+    }
+
+    .faq-item h3 {
+        font-size: 15px;
+    }
+
+    .faq-item p {
+        font-size: 12px;
+    }
+}
+
+/* =========================
+MEN'S JEANS SECTION
+========================= */
+
+.mens-jeans{
+    padding:80px 5%;
+    background:#111;
+}
+
+/* SECTION TITLE */
+
+.mens-jeans .section-title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.mens-jeans .section-title h2{
+    font-size:42px;
+    color:#fff;
+    font-weight:700;
+    margin-bottom:10px;
+    animation:fadeUp .8s ease;
+}
+
+.mens-jeans .section-title p{
+    color:#ccc;
+    font-size:16px;
+    animation:fadeUp 1s ease;
+}
+
+/* VIEW ALL BUTTON */
+
+.mens-jeans .view-more-wrapper{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.mens-jeans .view-more-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:50px;
+    font-size:15px;
+    font-weight:600;
+    transition:.4s ease;
+}
+
+.mens-jeans .view-more-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+    transform:translateY(-4px);
+}
+
+.mens-jeans .view-more-btn i{
+    transition:.3s;
+}
+
+.mens-jeans .view-more-btn:hover i{
+    transform:translateX(5px);
+}
+
+/* GRID (reuse your shirt grid style) */
+
+.mens-jeans .shirts-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* CARD */
+
+.mens-jeans .shirt-card{
+    background:#1a1a1a;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.4s ease;
+    animation:cardFade .8s ease;
+}
+
+/* HOVER EFFECT */
+
+.mens-jeans .shirt-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(255,63,108,.25);
+}
+
+/* IMAGE */
+
+.mens-jeans .shirt-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    display:block;
+    transition:.5s ease;
+}
+
+.mens-jeans .shirt-card:hover img{
+    transform:scale(1.08);
+}
+
+/* SALE BADGE */
+
+.mens-jeans .sale-badge{
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:#ff3f6c;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:600;
+    animation:pulse 2s infinite;
+}
+
+/* INFO */
+
+.mens-jeans .shirt-info{
+    padding:15px;
+}
+
+.mens-jeans .shirt-info h3{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:6px;
+}
+
+.mens-jeans .shirt-info p{
+    color:#aaa;
+    font-size:13px;
+    margin-bottom:12px;
+}
+
+/* PRICE */
+
+.mens-jeans .price{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:15px;
+}
+
+.mens-jeans .new-price{
+    color:#ff3f6c;
+    font-size:20px;
+    font-weight:700;
+}
+
+.mens-jeans .old-price{
+    color:#777;
+    font-size:13px;
+    text-decoration:line-through;
+}
+
+/* BUTTON */
+
+.mens-jeans .shop-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#ff3f6c;
+    color:#fff;
+    padding:10px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s ease;
+}
+
+.mens-jeans .shop-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+    .mens-jeans .shirts-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .mens-jeans .shirt-card img{
+        height:220px;
+    }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .mens-jeans{
+        padding:60px 15px;
+    }
+
+    .mens-jeans .section-title h2{
+        font-size:30px;
+    }
+
+    .mens-jeans .section-title p{
+        font-size:14px;
+    }
+
+    .mens-jeans .shirts-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .mens-jeans .shirt-card img{
+        height:160px;
+    }
+
+    .mens-jeans .shirt-info{
+        padding:10px;
+    }
+
+    .mens-jeans .shirt-info h3{
+        font-size:14px;
+    }
+
+    .mens-jeans .shirt-info p{
+        display:none;
+    }
+
+    .mens-jeans .new-price{
+        font-size:16px;
+    }
+
+    .mens-jeans .old-price{
+        font-size:11px;
+    }
+
+    .mens-jeans .shop-btn{
+        font-size:12px;
+        padding:8px;
+    }
+
+    .mens-jeans .sale-badge{
+        font-size:9px;
+        padding:4px 8px;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+    .mens-jeans .shirts-grid{
+        gap:12px;
+    }
+
+    .mens-jeans .shirt-card img{
+        height:140px;
+    }
+
+    .mens-jeans .shirt-info h3{
+        font-size:13px;
+    }
+
+    .mens-jeans .new-price{
+        font-size:15px;
+    }
+
+    .mens-jeans .shop-btn{
+        font-size:11px;
+    }
+}
+
+
+/* =========================
+HANDBAGS SECTION (OVERRIDE STYLE)
+========================= */
+
+.handbags-section{
+    padding:80px 5%;
+    background:#111;
+}
+
+/* TITLE */
+.handbags-section .section-title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.handbags-section .section-title h2{
+    font-size:42px;
+    color:#fff;
+    font-weight:700;
+    margin-bottom:10px;
+    position:relative;
+}
+
+.handbags-section .section-title p{
+    color:#ccc;
+    font-size:16px;
+}
+
+/* VIEW ALL BUTTON */
+.handbags-section .view-more-wrapper{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.handbags-section .view-more-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s ease;
+}
+
+.handbags-section .view-more-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+    transform:translateY(-4px);
+}
+
+/* GRID (USING SAME CLASS - just spacing adjust) */
+.handbags-section .shirts-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* CARD (reusing shirt-card with handbag theme) */
+.handbags-section .shirt-card{
+    background:#1a1a1a;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.4s ease;
+}
+
+.handbags-section .shirt-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(255,63,108,.25);
+}
+
+/* IMAGE */
+.handbags-section .shirt-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:.5s ease;
+}
+
+.handbags-section .shirt-card:hover img{
+    transform:scale(1.08);
+}
+
+/* SALE BADGE */
+.handbags-section .sale-badge{
+    background:#ff3f6c;
+    color:#fff;
+    font-size:11px;
+    padding:6px 12px;
+    border-radius:30px;
+    position:absolute;
+    top:12px;
+    left:12px;
+    font-weight:600;
+    animation:pulse 2s infinite;
+}
+
+/* INFO */
+.handbags-section .shirt-info{
+    padding:15px;
+}
+
+.handbags-section .shirt-info h3{
+    color:#fff;
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.handbags-section .shirt-info p{
+    color:#aaa;
+    font-size:13px;
+    margin-bottom:12px;
+}
+
+/* PRICE */
+.handbags-section .price{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.handbags-section .new-price{
+    color:#ff3f6c;
+    font-size:20px;
+    font-weight:700;
+}
+
+.handbags-section .old-price{
+    color:#777;
+    font-size:13px;
+    text-decoration:line-through;
+}
+
+/* BUTTON */
+.handbags-section .shop-btn{
+    display:block;
+    text-align:center;
+    background:#ff3f6c;
+    color:#fff;
+    padding:10px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.handbags-section .shop-btn:hover{
+    background:#fff;
+    color:#ff3f6c;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+    .handbags-section .shirts-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    .handbags-section{
+        padding:60px 15px;
+    }
+
+    .handbags-section .section-title h2{
+        font-size:30px;
+    }
+
+    .handbags-section .shirts-grid{
+        gap:15px;
+    }
+
+    .handbags-section .shirt-card img{
+        height:170px;
+    }
+
+    .handbags-section .shirt-info p{
+        display:none;
+    }
+
+    .handbags-section .new-price{
+        font-size:16px;
+    }
+
+    .handbags-section .shop-btn{
+        font-size:12px;
+        padding:8px;
+    }
+}
+
+@media(max-width:480px){
+
+    .handbags-section .shirt-card img{
+        height:140px;
+    }
+
+    .handbags-section .shirt-info h3{
+        font-size:13px;
+    }
+
+    .handbags-section .new-price{
+        font-size:15px;
+    }
+
+    .handbags-section .shop-btn{
+        font-size:11px;
+    }
+}
+

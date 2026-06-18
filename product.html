@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+    </div>
+
+    <ul>
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-chart-line"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="order.html">
+                <i class="fas fa-shopping-cart"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="reviews.html">
+                <i class="fas fa-star"></i>
+                Reviews
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fas fa-cog"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="adminEmail"></span>
+        </div>
+
+    </div>
+
+    <!-- PRODUCTS SECTION -->
+
+<div class="products-section">
+
+    <div class="section-header">
+
+        <h3>Product Management</h3>
+
+        <a href="404.html" class="add-product-btn">
+            <i class="fas fa-plus"></i>
+            Add Product
+        </a>
+
+    </div>
+
+    <!-- PRODUCT CARDS -->
+
+    <div class="products-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card">
+
+            <div class="product-badge">Sale</div>
+
+            <img src="shirt1.webp" alt="Product">
+
+            <div class="product-info">
+
+                <h4>Premium Men's Shirt</h4>
+
+                <p>Category: Men's Fashion</p>
+
+                <div class="price">
+                    <span class="new-price">₹999</span>
+                    <span class="old-price">₹1499</span>
+                </div>
+
+                <div class="stock">
+                    <i class="fas fa-box"></i>
+                    In Stock: 120
+                </div>
+
+                <div class="product-actions">
+
+                    <button class="edit-btn">
+                        <i class="fas fa-edit"></i>
+                        Edit
+                    </button>
+
+                    <button class="delete-btn">
+                        <i class="fas fa-trash"></i>
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card">
+
+            <img src="shoe1.webp" alt="Product">
+
+            <div class="product-info">
+
+                <h4>Running Sneakers</h4>
+
+                <p>Category: Footwear</p>
+
+                <div class="price">
+                    <span class="new-price">₹1,899</span>
+                    <span class="old-price">₹2,499</span>
+                </div>
+
+                <div class="stock">
+                    <i class="fas fa-box"></i>
+                    In Stock: 75
+                </div>
+
+                <div class="product-actions">
+
+                    <button class="edit-btn">
+                        <i class="fas fa-edit"></i>
+                        Edit
+                    </button>
+
+                    <button class="delete-btn">
+                        <i class="fas fa-trash"></i>
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card">
+
+            <div class="product-badge">New</div>
+
+            <img src="dress1.webp" alt="Product">
+
+            <div class="product-info">
+
+                <h4>Women's Party Dress</h4>
+
+                <p>Category: Women's Wear</p>
+
+                <div class="price">
+                    <span class="new-price">₹2,299</span>
+                    <span class="old-price">₹2,999</span>
+                </div>
+
+                <div class="stock">
+                    <i class="fas fa-box"></i>
+                    In Stock: 58
+                </div>
+
+                <div class="product-actions">
+
+                    <button class="edit-btn">
+                        <i class="fas fa-edit"></i>
+                        Edit
+                    </button>
+
+                    <button class="delete-btn">
+                        <i class="fas fa-trash"></i>
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card">
+
+            <img src="watch.webp" alt="Product">
+
+            <div class="product-info">
+
+                <h4>Luxury Wrist Watch</h4>
+
+                <p>Category: Accessories</p>
+
+                <div class="price">
+                    <span class="new-price">₹3,499</span>
+                    <span class="old-price">₹4,499</span>
+                </div>
+
+                <div class="stock">
+                    <i class="fas fa-box"></i>
+                    In Stock: 40
+                </div>
+
+                <div class="product-actions">
+
+                    <button class="edit-btn">
+                        <i class="fas fa-edit"></i>
+                        Edit
+                    </button>
+
+                    <button class="delete-btn">
+                        <i class="fas fa-trash"></i>
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

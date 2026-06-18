@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-Commerce</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <a href="index.html" class="logo">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+        <form class="search-box" id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+            <i class="fas fa-search"></i>
+        </form>
+
+        <div class="header-icons">
+            <a href="login.html">
+                <i class="far fa-user"></i>
+                <span>Login</span>
+            </a>
+
+            <a href="cart.html" class="cart-link">
+    <i class="fas fa-shopping-bag"></i>
+    <span>Bag</span>
+    <span id="cart-count">0</span>
+</a>
+        </div>
+
+    </div>
+
+
+<nav class="navbar">
+
+    <div class="close-btn">
+        <i class="fas fa-times"></i>
+    </div>
+
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="#">Men <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="shirt.html">Shirts</a>
+                <a href="jean.html">Jeans</a>
+                <a href="men-footwear.html">Footwear</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Women <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="dress.html">Dresses</a>
+                <a href="women-footwear.html">Footwear</a>
+                <a href="handbags.html">Handbags</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">Kids <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="boy.html">Boys Wear</a>
+                <a href="girl.html">Girls Wear</a>
+            </div>
+        </div>
+
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- JEANS PAGE BANNER -->
+
+<section class="jeans-banner">
+
+    <div class="jeans-banner-overlay"></div>
+
+    <div class="jeans-banner-content">
+
+        <span class="jeans-banner-tag">
+            Premium Denim Collection
+        </span>
+
+        <h1>Men’s Stylish Jeans</h1>
+
+        <p>
+            Explore trendy slim fit, skinny, and relaxed jeans designed
+            for comfort, durability, and modern style.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MEN'S JEANS SECTION -->
+
+<section class="mens-jeans" data-aos="fade-right">
+
+    <div class="shirts-grid">
+
+        <!-- Product 1 -->
+
+        <div class="shirt-card"
+             data-name="Slim Fit Blue Jeans"
+             data-price="1499"
+             data-image="jean1.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">20% OFF</span>
+
+            <img src="jean1.webp" alt="Slim Fit Jeans">
+
+            <div class="shirt-info">
+                <h3>Slim Fit Blue Jeans</h3>
+                <p>Modern slim fit for a stylish everyday look.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1499</span>
+                    <span class="old-price">₹1899</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 2 -->
+
+        <div class="shirt-card"
+             data-name="Regular Fit Denim Jeans"
+             data-price="1299"
+             data-image="jean2.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">25% OFF</span>
+
+            <img src="jean2.webp" alt="Regular Fit Jeans">
+
+            <div class="shirt-info">
+                <h3>Regular Fit Denim Jeans</h3>
+                <p>Classic denim design with superior comfort.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1299</span>
+                    <span class="old-price">₹1699</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 3 -->
+
+        <div class="shirt-card"
+             data-name="Distressed Fashion Jeans"
+             data-price="1699"
+             data-image="jean3.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">30% OFF</span>
+
+            <img src="jean3.webp" alt="Distressed Jeans">
+
+            <div class="shirt-info">
+                <h3>Distressed Fashion Jeans</h3>
+                <p>Trendy ripped design for a bold statement.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1699</span>
+                    <span class="old-price">₹2299</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 4 -->
+
+        <div class="shirt-card"
+             data-name="Stretch Skinny Jeans"
+             data-price="1599"
+             data-image="jean4.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">15% OFF</span>
+
+            <img src="jean4.webp" alt="Skinny Jeans">
+
+            <div class="shirt-info">
+                <h3>Stretch Skinny Jeans</h3>
+                <p>Flexible fabric with a sleek modern fit.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1599</span>
+                    <span class="old-price">₹1899</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 5 -->
+
+        <div class="shirt-card"
+             data-name="Black Straight Fit Jeans"
+             data-price="1799"
+             data-image="jean5.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">35% OFF</span>
+
+            <img src="jean5.webp" alt="Black Jeans">
+
+            <div class="shirt-info">
+                <h3>Black Straight Fit Jeans</h3>
+                <p>Premium black denim for versatile styling.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1799</span>
+                    <span class="old-price">₹2699</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+        <!-- Product 6 -->
+
+        <div class="shirt-card"
+             data-name="Cargo Denim Jeans"
+             data-price="1999"
+             data-image="jean6.webp"
+             data-aos="zoom-in">
+
+            <span class="sale-badge">20% OFF</span>
+
+            <img src="jean6.webp" alt="Cargo Jeans">
+
+            <div class="shirt-info">
+                <h3>Cargo Denim Jeans</h3>
+                <p>Utility-inspired design with extra pockets.</p>
+
+                <div class="price">
+                    <span class="new-price">₹1999</span>
+                    <span class="old-price">₹2499</span>
+                </div>
+
+                <a href="#" class="shop-btn">Add to Cart</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+PROFESSIONAL FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <!-- NEWSLETTER -->
+
+    <div class="footer-newsletter">
+
+        <h3>Subscribe Newsletter</h3>
+
+        <p>
+            Get updates on new arrivals, exclusive offers,
+            and seasonal discounts.
+        </p>
+
+        <form id="newsletterForm">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </div>
+
+
+    <div class="footer-container">
+
+        <!-- LOGO & ABOUT -->
+
+        <div class="footer-column footer-about">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, footwear, accessories, and lifestyle products.
+                We deliver premium quality products at affordable prices
+                with secure shopping and fast delivery.
+            </p>
+
+            <div class="footer-social">
+                <a href="404.html" >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="404.html" >
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CATEGORIES -->
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="shirt.html">Men's Fashion</a></li>
+                <li><a href="dress.html">Women's Fashion</a></li>
+                <li><a href="boy.html">Boys Wear</a></li>
+                <li><a href="girl.html">Girls Wear</a></li>
+                <li><a href="men-footwear.html">Men's Footwear</a></li>
+                <li><a href="women-footwear.html">Women's Footwear</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-column">
+
+            <h3>Contact Info</h3>
+
+            <ul class="footer-contact">
+
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Chennai, Tamil Nadu, India
+                </li>
+
+                <li>
+                    <i class="fas fa-phone-alt"></i>
+                    +91 98765 43210
+                </li>
+
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    stackly@shopmart.com
+                </li>
+
+                <li>
+                    <i class="fas fa-clock"></i>
+                    Mon - Sat : 9:00 AM - 8:00 PM
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly ShopMart. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms & Conditions</a>
+            <a href="404.html">Refund Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

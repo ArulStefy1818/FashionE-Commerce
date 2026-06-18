@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="customer-dashboard.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customer-dashboard.html">
+                <i class="fas fa-home"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="myorder.html">
+                <i class="fas fa-shopping-bag"></i>
+                My Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">
+                <i class="fas fa-heart"></i>
+                Wishlist
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="address.html">
+                <i class="fas fa-map-marker-alt"></i>
+                Addresses
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Customer Dashboard</h2>
+
+        <div class="customer-profile">
+    <i class="fas fa-user-circle"></i>
+    <span id="customerEmail"></span>
+</div>
+
+    </div>
+
+    <!-- =========================
+PROFILE SECTION
+========================= -->
+
+<div class="profile-section">
+
+    <div class="profile-header">
+
+        <h3>My Profile</h3>
+
+        <button class="edit-profile-btn">
+            <i class="fas fa-pen"></i>
+            Edit Profile
+        </button>
+
+    </div>
+
+    <div class="profile-card">
+
+        <!-- PROFILE IMAGE -->
+        <div class="profile-avatar">
+
+            <img src="team1.webp" alt="User Profile">
+
+            <span class="online-status"></span>
+
+        </div>
+
+        <!-- PROFILE DETAILS -->
+        <div class="profile-details">
+
+            <h2 id="customerName">John Doe</h2>
+
+            <p class="profile-email">
+                <i class="fas fa-envelope"></i>
+                <span id="customerEmail">john@gmail.com</span>
+            </p>
+
+            <p class="profile-phone">
+                <i class="fas fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p class="profile-location">
+                <i class="fas fa-map-marker-alt"></i>
+                Chennai, Tamil Nadu
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- QUICK STATS -->
+    <div class="profile-stats">
+
+        <div class="stat-box">
+            <h4>12</h4>
+            <p>Orders</p>
+        </div>
+
+        <div class="stat-box">
+            <h4>5</h4>
+            <p>Wishlist</p>
+        </div>
+
+        <div class="stat-box">
+            <h4>3</h4>
+            <p>Addresses</p>
+        </div>
+
+        <div class="stat-box">
+            <h4>₹8,499</h4>
+            <p>Total Spent</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+</html>
